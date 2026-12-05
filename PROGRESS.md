@@ -12,6 +12,7 @@ Pace: 10 lessons per daily run. Source for content: private repo `Mucri/igcse-ph
 | 5 Effects of Forces | done 5 Dec 2026 | none | 4 figures. No video: lengths unconfirmable from the cloud (see Lesson 2). Covers the Forces article up to Stretching Forces |
 | 6 Turning Effect of Forces | done 5 Dec 2026 | none | 3 figures. No video: lengths unconfirmable from the cloud (see Lesson 2). Covers the Forces article's Turning Forces part (incl. wheelbarrow, cat-and-person beam, crane) |
 | 7 Centre of Gravity | done 5 Dec 2026 | none | 3 figures. No video: lengths unconfirmable from the cloud (see Lesson 2). Covers the Forces article's Centre of Gravity and Stability parts; with Lessons 5 and 6 the whole article is covered |
+| 8 Momentum | done 5 Dec 2026 | none | 2 figures. All Supplement (syllabus 1.6 is Supplement only, as the article's Extended label confirms). Fixed the article's unit slips (m/s^2 for velocities). No video: lengths unconfirmable from the cloud |
 
 ## Quizzes
 | Topic | Status |
