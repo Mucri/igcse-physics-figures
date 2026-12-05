@@ -18,6 +18,7 @@ Videos (5 Dec 2026, wake 1): none added to Lessons 2-11. From the cloud, YouTube
 | 9 Energy | done 5 Dec 2026 | none | 3 figures. No video: lengths unconfirmable from the cloud (see Lesson 2). Covers the Energy part of the Energy, Work and Power article (stores, transfers, conservation, flow and Sankey diagrams, Ek and Ep) |
 | 10 Work | done 5 Dec 2026 | none | 2 figures. No video: lengths unconfirmable from the cloud (see Lesson 2). Covers the Work part of the article (incl. the stair-climbing activity) |
 | 11 Energy Resources | done 5 Dec 2026 | none | 3 figures. No video: lengths unconfirmable from the cloud (see Lesson 2). Covers the Energy Resources, The Sun and Efficiency parts of the article; biofuels added from the syllabus (the article has none) |
+| 12 Power | done 6 Dec 2026 | none | 2 figures. No video: lengths unconfirmable from the cloud (see Lesson 2). Covers the Power part of the Energy, Work and Power article (athletes A and B, the watt, converting times, measuring power); stair-run method and energy-time graph added. With Lessons 9-11 the whole article is covered |
 
 ## Quizzes
 | Topic | Status |
