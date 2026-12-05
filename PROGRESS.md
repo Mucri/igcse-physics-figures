@@ -2,6 +2,8 @@
 
 Pace: 10 lessons per daily run. Source for content: private repo `Mucri/igcse-physics-wix` (saved Wix articles), the 0625 2026-2028 syllabus (version 2), Kennett & Duncan 4th ed.
 
+Videos (5 Dec 2026, wake 1): none added to Lessons 2-11. From the cloud, YouTube watch pages return a bot-check page (no lengthSeconds), search-result pages are blocked by robots.txt, and the shell cannot reach youtube.com, so no video length could be confirmed (rule: never include an unconfirmed length). Claude in Chrome was not available. Revisit when Chrome is available: add up to 3 checked videos per lesson to tools/videos.py and re-render.
+
 ## Lessons
 | Lesson | Status | Videos | Notes |
 |---|---|---|---|
@@ -16,8 +18,6 @@ Pace: 10 lessons per daily run. Source for content: private repo `Mucri/igcse-ph
 | 9 Energy | done 5 Dec 2026 | none | 3 figures. No video: lengths unconfirmable from the cloud (see Lesson 2). Covers the Energy part of the Energy, Work and Power article (stores, transfers, conservation, flow and Sankey diagrams, Ek and Ep) |
 | 10 Work | done 5 Dec 2026 | none | 2 figures. No video: lengths unconfirmable from the cloud (see Lesson 2). Covers the Work part of the article (incl. the stair-climbing activity) |
 | 11 Energy Resources | done 5 Dec 2026 | none | 3 figures. No video: lengths unconfirmable from the cloud (see Lesson 2). Covers the Energy Resources, The Sun and Efficiency parts of the article; biofuels added from the syllabus (the article has none) |
-
-Videos (5 Dec 2026, wake 1): none added to Lessons 2-11. From the cloud, YouTube watch pages return a bot-check page (no lengthSeconds), search-result pages are blocked by robots.txt, and the shell cannot reach youtube.com, so no video length could be confirmed (rule: never include an unconfirmed length). Claude in Chrome was not available. Revisit when Chrome is available: add up to 3 checked videos per lesson to tools/videos.py and re-render.
 
 ## Quizzes
 | Topic | Status |
