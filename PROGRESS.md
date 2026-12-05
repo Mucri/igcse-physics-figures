@@ -9,6 +9,7 @@ Pace: 10 lessons per daily run. Source for content: private repo `Mucri/igcse-ph
 | 2 Motion | done 5 Dec 2026 | none | 3 figures. No video added: from the cloud, YouTube watch pages return a bot-check page and search pages are blocked, so no length could be confirmed (videos.py rule); add when Chrome is available |
 | 3 Mass and Weight | done 5 Dec 2026 | none | 3 figures. No video: lengths unconfirmable from the cloud (see Lesson 2) |
 | 4 Density | done 5 Dec 2026 | none | 3 figures. No video: lengths unconfirmable from the cloud (see Lesson 2) |
+| 5 Effects of Forces | done 5 Dec 2026 | none | 4 figures. No video: lengths unconfirmable from the cloud (see Lesson 2). Covers the Forces article up to Stretching Forces |
 
 ## Quizzes
 | Topic | Status |
