@@ -8,6 +8,7 @@ Pace: 10 lessons per daily run. Source for content: private repo `Mucri/igcse-ph
 | 1 Physical Quantities and Measurement Techniques | done 5 Dec 2026 (pilot) | 3 checked (1:21, 1:09, 3:05) | Wix article has no video; lengths read from YouTube search results in Chrome, embedding confirmed by oEmbed |
 | 2 Motion | done 5 Dec 2026 | none | 3 figures. No video added: from the cloud, YouTube watch pages return a bot-check page and search pages are blocked, so no length could be confirmed (videos.py rule); add when Chrome is available |
 | 3 Mass and Weight | done 5 Dec 2026 | none | 3 figures. No video: lengths unconfirmable from the cloud (see Lesson 2) |
+| 4 Density | done 5 Dec 2026 | none | 3 figures. No video: lengths unconfirmable from the cloud (see Lesson 2) |
 
 ## Quizzes
 | Topic | Status |
