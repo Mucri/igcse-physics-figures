@@ -5,6 +5,7 @@ Pace: 10 lessons per daily run. Source for content: private repo `Mucri/igcse-ph
 ## Lessons
 | Lesson | Status | Videos | Notes |
 |---|---|---|---|
+| 1 Physical Quantities and Measurement Techniques | done 5 Dec 2026 (pilot) | 3 checked (1:21, 1:09, 3:05) | Wix article has no video; lengths read from YouTube search results in Chrome, embedding confirmed by oEmbed |
 
 ## Quizzes
 | Topic | Status |
