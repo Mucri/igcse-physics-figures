@@ -1,0 +1,5 @@
+out/shot_*
+out/peek*
+out/_preview_*
+__pycache__/
+*.imscc.tmp
