@@ -21,6 +21,7 @@ Videos (5 Dec 2026, wake 1): none added to Lessons 2-11. From the cloud, YouTube
 | 12 Power | done 6 Dec 2026 | none | 2 figures. No video: lengths unconfirmable from the cloud (see Lesson 2). Covers the Power part of the Energy, Work and Power article (athletes A and B, the watt, converting times, measuring power); stair-run method and energy-time graph added. With Lessons 9-11 the whole article is covered |
 | 13 Pressure | done 6 Dec 2026 | none | 3 figures. No video: lengths unconfirmable from the cloud (see Lesson 2). Covers all of the Pressure article (fizzy drink, hosepipe in N/cm2, digger and hydraulics, pin and ski, study-skills wording, pressure in liquids, divers, total pressure). Key Terms for Topic 1. Own submarine example (article's 10 300 000 Pa used g = 10) |
 | 14 States of Matter | done 6 Dec 2026 | none | 2 figures. No video: lengths unconfirmable from the cloud (see Lesson 2). Covers the Kinetic Particle Model article from the introduction through The Structure of Matter (properties, changes of state, hard-to-classify materials); evaporation vs boiling and a melting/boiling point table added from the syllabus. Syllabus page 19 |
+| 15 Particle Model | done 6 Dec 2026 | none | 3 figures. No video: lengths unconfirmable from the cloud (see Lesson 2). Covers the article's molecular structure of solids, liquids and gases (incl. Extended forces), cooling and absolute zero, gas molecules and temperature, pressure in gases and Brownian motion (smoke cell, Extended momentum point). Syllabus page 19 |
 
 ## Quizzes
 | Topic | Status |
