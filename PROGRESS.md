@@ -45,6 +45,7 @@ Syllabus page numbers (6 Dec 2026): the PDF footer "Back to contents page ... NN
 |---|---|
 | 1 Motion, Forces and Energy | done 6 Dec 2026: tools/quizzes/igcse-quiz01-motion-forces-energy-source.md, 15 questions (5 MCQ, 10 numerical) covering Lessons 1-13; answers checked in Python; converts with text2qti (15 points) |
 | 2 Thermal Physics | done 6 Dec 2026: tools/quizzes/igcse-quiz02-thermal-physics-source.md, 15 questions (10 MCQ, 5 numerical) covering Lessons 14-23; answers checked in Python; converts with text2qti (15 points). Partial cartridge test build lists Lessons 1-23 and Quizzes 1-2 |
+| 3 Waves | done 6 Dec 2026: tools/quizzes/igcse-quiz03-waves-source.md, 15 questions (9 MCQ, 6 numerical) covering Lessons 24-30; answers checked in Python; converts with text2qti (15 points). Partial cartridge test build lists Lessons 1-30 and Quizzes 1-3 |
 
 ## Cartridge
 Not built yet (built after Quiz 6; partial test builds allowed).
