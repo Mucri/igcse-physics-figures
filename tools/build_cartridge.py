@@ -1,5 +1,6 @@
-"""Build one Canvas Common Cartridge (.imscc) holding a single module:
-Topic sub-headers, the lesson pages (Canvas wiki pages) and, after each topic, its quiz.
+"""Build one Canvas Common Cartridge (.imscc) laid out like the IGCSE Maths 0580 course:
+an INTRODUCTION module (Welcome!, Course Structure and Content Overview, Syllabus, Assessment overview; built by intro.py),
+then one module per topic ("1 Motion, Forces and Energy", ...) holding its lesson pages and, last, its quiz.
 
 Usage: python3 build_cartridge.py OUT.imscc LESSON_DIR QUIZ_DIR
   LESSON_DIR holds the lesson HTML files (names as in render.FILES)
@@ -10,9 +11,9 @@ import sys, os, re, html, hashlib, zipfile, subprocess, tempfile, glob, shutil
 from xml.sax.saxutils import escape
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import plan
+import plan, intro
 MODULE_TITLE = "Cambridge IGCSE Physics (0625)"
-TOPICS = [("Topic %d: %s" % (t[0], t[1]), list(range(t[2], t[3] + 1)), t[0]) for t in plan.TOPICS]
+TOPICS = [("%d %s" % (t[0], t[1]), list(range(t[2], t[3] + 1)), t[0]) for t in plan.TOPICS]
 FILES = {n: plan.filename(n) for n in plan.L}
 
 def gid(*parts):
@@ -26,37 +27,41 @@ def build(out, lesson_dir, quiz_dir):
     tmp = tempfile.mkdtemp()
     os.makedirs(os.path.join(tmp, "wiki_content")); os.makedirs(os.path.join(tmp, "course_settings"))
     os.makedirs(os.path.join(tmp, "non_cc_assessments"))
-    resources, org_items, mod_items, report = [], [], [], []
-    pos = 0
+    resources, report = [], []
+    modules = []   # (title, org_items, mod_items)
+    def new_module(title):
+        modules.append((title, [], []))
     def add_item(title, ctype, ref):
-        nonlocal pos
-        pos += 1
-        iid = gid("item", title, pos)
-        org_items.append('<item identifier="%s"%s><title>%s</title></item>' % (
-            iid, (' identifierref="%s"' % ref) if ref else "", escape(title)))
+        _, org_items, mod_items = modules[-1]
+        pos = len(mod_items) + 1
+        iid = gid("item", modules[-1][0], title, pos)
+        org_items.append('<item identifier="%s" identifierref="%s"><title>%s</title></item>' % (iid, ref, escape(title)))
         mod_items.append(
             "<item identifier=\"%s\"><content_type>%s</content_type><workflow_state>active</workflow_state>"
-            "<title>%s</title>%s<position>%d</position><new_tab/><indent>%d</indent><link_settings_json>null</link_settings_json></item>"
-            % (iid, ctype, escape(title), ("<identifierref>%s</identifierref>" % ref) if ref else "", pos,
-               0 if ctype == "ContextModuleSubHeader" else 1))
+            "<title>%s</title><identifierref>%s</identifierref><position>%d</position><new_tab/><indent>0</indent><link_settings_json>null</link_settings_json></item>"
+            % (iid, ctype, escape(title), ref, pos))
+    def add_page(fname, title, body, rid):
+        page = ('<html>\n<head>\n<meta http-equiv="Content-Type" content="text/html; charset=utf-8">\n'
+                '<title>%s</title>\n<meta name="identifier" content="%s">\n<meta name="editing_roles" content="teachers">\n'
+                '<meta name="workflow_state" content="active">\n</head>\n<body>\n%s\n</body>\n</html>\n'
+                % (escape(title), rid, body))
+        open(os.path.join(tmp, fname), "w", encoding="utf-8").write(page)
+        resources.append('<resource identifier="%s" type="webcontent" href="%s"><file href="%s"/></resource>' % (rid, fname, fname))
+        add_item(title, "WikiPage", rid)
+    new_module("INTRODUCTION")
+    for fname, title, body in intro.PAGES:
+        add_page("wiki_content/" + fname, title, body, gid("intro", fname))
+        report.append("intro %s" % title)
     for header, lessons, qn in TOPICS:
-        if any(os.path.exists(os.path.join(lesson_dir, FILES[n])) for n in lessons):
-            add_item(header, "ContextModuleSubHeader", None)
+        new_module(header)
+        report.append("module %s" % header)
         for n in lessons:
             src = os.path.join(lesson_dir, FILES[n])
             if not os.path.exists(src):
                 report.append("missing lesson %d (%s)" % (n, FILES[n])); continue
             body = open(src, encoding="utf-8").read()
             title = page_title(body)
-            rid = gid("page", n)
-            fname = "wiki_content/lesson-%02d.html" % n
-            page = ('<html>\n<head>\n<meta http-equiv="Content-Type" content="text/html; charset=utf-8">\n'
-                    '<title>%s</title>\n<meta name="identifier" content="%s">\n<meta name="editing_roles" content="teachers">\n'
-                    '<meta name="workflow_state" content="active">\n</head>\n<body>\n%s\n</body>\n</html>\n'
-                    % (escape(title), rid, body))
-            open(os.path.join(tmp, fname), "w", encoding="utf-8").write(page)
-            resources.append('<resource identifier="%s" type="webcontent" href="%s"><file href="%s"/></resource>' % (rid, fname, fname))
-            add_item(title, "WikiPage", rid)
+            add_page("wiki_content/lesson-%02d.html" % n, title, body, gid("page", n))
             report.append("page  L%-2d %s" % (n, title))
         qsrc = glob.glob(os.path.join(quiz_dir, "igcse-quiz%02d-*-source.md" % qn))
         if not qsrc:
@@ -83,12 +88,16 @@ def build(out, lesson_dir, quiz_dir):
                          '<file href="%s/assessment_meta.xml"/><file href="non_cc_assessments/%s.xml.qti"/></resource>' % (dep, qid, qid, qid))
         add_item(title, "Quizzes::Quiz", qid)
         report.append("quiz  Q%d  %s (%s points)" % (qn, title, re.search(r"<points_possible>(.*?)<", meta).group(1)))
-    mid = gid("module", MODULE_TITLE)
+    mods, orgs = [], []
+    for k, (mtitle, org_items, mod_items) in enumerate(modules):
+        mid = gid("module", mtitle)
+        mods.append('<module identifier="%s"><title>%s</title><workflow_state>active</workflow_state><position>%d</position>'
+                    '<require_sequential_progress>false</require_sequential_progress><locked>false</locked><items>\n%s\n</items></module>\n'
+                    % (mid, escape(mtitle), k + 1, "\n".join(mod_items)))
+        orgs.append('<item identifier="%s"><title>%s</title>\n%s\n</item>' % (mid, escape(mtitle), "\n".join(org_items)))
     module_meta = ('<?xml version="1.0" encoding="UTF-8"?>\n<modules xmlns="http://canvas.instructure.com/xsd/cccv1p0" '
                    'xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://canvas.instructure.com/xsd/cccv1p0 '
-                   'https://canvas.instructure.com/xsd/cccv1p0.xsd">\n<module identifier="%s"><title>%s</title>'
-                   '<workflow_state>unpublished</workflow_state><position>1</position><require_sequential_progress>false</require_sequential_progress>'
-                   '<locked>false</locked><items>\n%s\n</items></module>\n</modules>\n' % (mid, escape(MODULE_TITLE), "\n".join(mod_items)))
+                   'https://canvas.instructure.com/xsd/cccv1p0.xsd">\n%s</modules>\n' % "".join(mods))
     open(os.path.join(tmp, "course_settings", "module_meta.xml"), "w", encoding="utf-8").write(module_meta)
     open(os.path.join(tmp, "course_settings", "canvas_export.txt"), "w").write("Canvas-format Common Cartridge built for Empiras Global Academy.\n")
     sid = gid("settings")
@@ -103,9 +112,9 @@ def build(out, lesson_dir, quiz_dir):
                 '<metadata><schema>IMS Common Cartridge</schema><schemaversion>1.1.0</schemaversion>'
                 '<lomimscc:lom><lomimscc:general><lomimscc:title><lomimscc:string>%s</lomimscc:string></lomimscc:title></lomimscc:general></lomimscc:lom></metadata>\n'
                 '<organizations><organization identifier="org_1" structure="rooted-hierarchy"><item identifier="LearningModules">'
-                '<item identifier="%s"><title>%s</title>\n%s\n</item></item></organization></organizations>\n'
+                '%s\n</item></organization></organizations>\n'
                 '<resources>\n%s\n</resources>\n</manifest>\n'
-                % (gid("manifest"), escape(MODULE_TITLE), mid, escape(MODULE_TITLE), "\n".join(org_items), "\n".join(resources)))
+                % (gid("manifest"), escape(MODULE_TITLE), "\n".join(orgs), "\n".join(resources)))
     open(os.path.join(tmp, "imsmanifest.xml"), "w", encoding="utf-8").write(manifest)
     # zip with imsmanifest.xml first
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as zf:

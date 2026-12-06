@@ -80,3 +80,5 @@ Syllabus page numbers (6 Dec 2026): the PDF footer "Back to contents page ... NN
 
 ## Cartridge
 done 6 Dec 2026: out/igcse-0625-canvas.imscc (528 KB) built with tools/build_cartridge.py: 58 lesson pages and 6 quizzes (15 points each), no missing items. Import in Canvas: Settings > Import Course Content > Common Cartridge 1.x Package > All content. Figures load from raw.githubusercontent.com (all checked 200).
+
+Restructured 6 Dec 2026 to match the IGCSE Maths 0580 cartridge: an INTRODUCTION module (Welcome!, Course Structure and Content Overview, Syllabus, Assessment overview; built by tools/intro.py from the 0625 2026-2028 syllabus, pages 7-11, 42-55), then one module per topic ("1 Motion, Forces and Energy" ... "6 Space Physics"), each with its lessons and, last, its quiz. 7 modules, 68 items; every reference resolves and every XML file parses.
