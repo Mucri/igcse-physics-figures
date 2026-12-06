@@ -1,0 +1,43 @@
+# 0625 (2026-2028) syllabus statements: 3.2 Light
+
+Fetched with WebFetch from the syllabus PDF on 6 Dec 2026 (Nairobi). No notes column text for any of these.
+
+## 3.2.1 Reflection of light (page 23)
+Core
+1 Define and use the terms normal, angle of incidence and angle of reflection
+2 Describe the formation of an optical image by a plane mirror and give its characteristics, i.e. same size, same distance from mirror, virtual
+3 State that for reflection, the angle of incidence is equal to the angle of reflection; recall and use this relationship
+Supplement
+4 Use simple constructions, measurements and calculations for reflection by plane mirrors
+
+## 3.2.2 Refraction of light (page 24)
+Core
+1 Define and use the terms normal, angle of incidence and angle of refraction
+2 Describe an experiment to show refraction of light by transparent blocks of different shapes
+3 Describe the passage of light through a transparent material (limited to the boundaries between two mediums only)
+4 State the meaning of critical angle
+5 Describe internal reflection and total internal reflection using both experimental and everyday examples
+Supplement
+6 Define refractive index, n, as the ratio of the speeds of a wave in two different regions
+7 Recall and use the equation n = sin i / sin r
+8 Recall and use the equation n = 1 / sin c
+9 Describe the use of optical fibres, particularly in telecommunications
+
+## 3.2.3 Thin lenses (page 24)
+Core
+1 Describe the action of thin converging and thin diverging lenses on a parallel beam of light
+2 Define and use the terms focal length, principal axis and principal focus (focal point)
+3 Draw and use ray diagrams for the formation of a real image by a converging lens
+4 Describe the characteristics of an image using the terms enlarged/same size/diminished, upright/inverted and real/virtual
+5 Know that a virtual image is formed when diverging rays are extrapolated backwards and does not form a visible projection on a screen
+Supplement
+6 Draw and use ray diagrams for the formation of a virtual image by a converging lens
+7 Describe the use of a single lens as a magnifying glass
+8 Describe the use of converging and diverging lenses to correct long-sightedness and short-sightedness
+
+## 3.2.4 Dispersion of light (page 24)
+Core
+1 Describe the dispersion of light as illustrated by the refraction of white light by a glass prism
+2 Know the traditional seven colours of the visible spectrum in order of frequency and in order of wavelength
+Supplement
+3 Recall that visible light of a single frequency is described as monochromatic
