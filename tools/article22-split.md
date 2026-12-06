@@ -15,7 +15,7 @@ Written 6 Dec 2026 (Nairobi). Between them the four lessons must cover every par
 - Total internal reflection, critical angle (semicircular block, 42 degrees), Extended n = 1/sin c and worked example 2 (n = 1.50)
 - Key Terms lines on refraction/TIR (binoculars, telescopes), Extended optical fibres (endoscopes, communications)
 
-## Lesson 27 Thin Lenses (3.2.3)
+## Lesson 27 Thin Lenses (3.2.3) - done
 - "Thin converging lenses", converging and diverging action (Figure 5), principal focus, focal length, optical (principal) axis
 - Ray diagrams, image characteristics, inversion demonstration, study-skills note
 - Extended: real or virtual, object inside the focal length (magnifying glass)
