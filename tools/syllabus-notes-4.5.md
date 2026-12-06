@@ -32,3 +32,5 @@ Core 5 State the advantages of high-voltage transmission
 Supp 6 Explain the principle of operation of a simple iron-cored transformer
 Supp 7 Recall and use the equation for 100% efficiency in a transformer IpVp = IsVs where p and s refer to primary and secondary
 Supp 8 Recall and use the equation P = I^2 R to explain why power losses in cables are smaller when the voltage is greater
+
+Topics 5-6 pages (footer before, after), checked 6 Dec 2026: 5.1.1-5.1.2 (34,35); 5.2.1-5.2.2 (35,36); 5.2.3-5.2.4 (36,37); 5.2.5 (37,38); 6.1.1 (37,38); 6.1.2 (38,40: footer 39 falls inside, so pages 39-40); 6.2.1 (39,40); 6.2.2 (40,41); 6.2.3 (41,42). plan.py updated for Lessons 47-58.
