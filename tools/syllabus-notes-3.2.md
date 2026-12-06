@@ -2,7 +2,7 @@
 
 Fetched with WebFetch from the syllabus PDF on 6 Dec 2026 (Nairobi). No notes column text for any of these.
 
-## 3.2.1 Reflection of light (page 23)
+## 3.2.1 Reflection of light (page 24)
 Core
 1 Define and use the terms normal, angle of incidence and angle of reflection
 2 Describe the formation of an optical image by a plane mirror and give its characteristics, i.e. same size, same distance from mirror, virtual
@@ -10,7 +10,7 @@ Core
 Supplement
 4 Use simple constructions, measurements and calculations for reflection by plane mirrors
 
-## 3.2.2 Refraction of light (page 24)
+## 3.2.2 Refraction of light (page 25)
 Core
 1 Define and use the terms normal, angle of incidence and angle of refraction
 2 Describe an experiment to show refraction of light by transparent blocks of different shapes
@@ -23,7 +23,7 @@ Supplement
 8 Recall and use the equation n = 1 / sin c
 9 Describe the use of optical fibres, particularly in telecommunications
 
-## 3.2.3 Thin lenses (page 24)
+## 3.2.3 Thin lenses (page 25)
 Core
 1 Describe the action of thin converging and thin diverging lenses on a parallel beam of light
 2 Define and use the terms focal length, principal axis and principal focus (focal point)
@@ -35,9 +35,11 @@ Supplement
 7 Describe the use of a single lens as a magnifying glass
 8 Describe the use of converging and diverging lenses to correct long-sightedness and short-sightedness
 
-## 3.2.4 Dispersion of light (page 24)
+## 3.2.4 Dispersion of light (page 25)
 Core
 1 Describe the dispersion of light as illustrated by the refraction of white light by a glass prism
 2 Know the traditional seven colours of the visible spectrum in order of frequency and in order of wavelength
 Supplement
 3 Recall that visible light of a single frequency is described as monochromatic
+
+Page numbers corrected 6 Dec 2026: the "Back to contents page ... NN" footer comes at the END of each page, so a heading is on the page of the first footer AFTER it (as used for Topic 2). Checked with WebFetch: 3.1 starts on page 23 (footer between statements 5 and 6, so 23-24), 3.2.1 page 24, 3.2.2-3.2.4 page 25, 3.3 page 26, 3.4 page 27, 4.1 page 28.

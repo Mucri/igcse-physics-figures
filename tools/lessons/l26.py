@@ -7,7 +7,7 @@ FOLD = folder(N)
 def fig(f, k, cap, alt, width=640): return figure(FOLD, f, "Figure 26.%d" % k, cap, alt, width)
 
 obj = objectives([dict(
-    code="3.2.2", name="Refraction of light", page="24",
+    code="3.2.2", name="Refraction of light", page="25",
     core=[("Define and use the terms normal, angle of incidence and angle of refraction", ""),
           ("Describe an experiment to show refraction of light by transparent blocks of different shapes", ""),
           ("Describe the passage of light through a transparent material (limited to the boundaries between two mediums only)", ""),
@@ -129,7 +129,7 @@ prac = practice([
      "(a) sin c = 1/1.48 = 0.676, so c = 42.5&deg;. &nbsp;(b) 70&deg; is greater than the critical angle, so the ray is totally internally reflected and stays in the core. &nbsp;(c) Any two of: carry much more information (data) per second; less energy lost over long distances, so fewer boosters needed; lighter and thinner; not affected by electrical interference; more secure.")])
 
 book = bookrefs([dict(section="Topic 3.2 <em>Light</em>, 3.2.2 Refraction of light: refraction at a boundary, refractive index, critical angle, total internal reflection, optical fibres", pages="136&ndash;159")])
-res = resources(book, "3.2.2", "24")
+res = resources(book, "3.2.2", "25")
 
 parts = [obj, intro, s1, s2, s3, s4, vids, mis, apps, summ, prac, res, end_badge(N),
          coming_next("Lesson 27: Thin Lenses",

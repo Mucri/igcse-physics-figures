@@ -7,7 +7,7 @@ FOLD = folder(N)
 def fig(f, k, cap, alt, width=640): return figure(FOLD, f, "Figure 27.%d" % k, cap, alt, width)
 
 obj = objectives([dict(
-    code="3.2.3", name="Thin lenses", page="24",
+    code="3.2.3", name="Thin lenses", page="25",
     core=[("Describe the action of thin converging and thin diverging lenses on a parallel beam of light", ""),
           ("Define and use the terms focal length, principal axis and principal focus (focal point)", ""),
           ("Draw and use ray diagrams for the formation of a real image by a converging lens", ""),
@@ -126,7 +126,7 @@ prac = practice([
      "(a) Short sight (short-sightedness, myopia). &nbsp;(b) The eye lens is too powerful (cannot be made thin enough) or the eyeball too long, so light from the distant board is focused in front of the retina, giving a blurred image. &nbsp;(c) A diverging lens: it spreads the rays out before they enter the eye, so the eye focuses them further back, on the retina.")])
 
 book = bookrefs([dict(section="Topic 3.2 <em>Light</em>, 3.2.3 Thin lenses: converging and diverging lenses, ray diagrams, real and virtual images, the magnifying glass, correcting sight", pages="136&ndash;159")])
-res = resources(book, "3.2.3", "24")
+res = resources(book, "3.2.3", "25")
 
 parts = [obj, intro, s1, s2, s3, s4, vids, mis, apps, summ, prac, res, end_badge(N),
          coming_next("Lesson 28: Dispersion of Light",

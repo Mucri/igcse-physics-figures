@@ -4,6 +4,8 @@ Pace: 10 lessons per daily run. Source for content: private repo `Mucri/igcse-ph
 
 Videos (5 Dec 2026, wake 1): none added to Lessons 2-11. From the cloud, YouTube watch pages return a bot-check page (no lengthSeconds), search-result pages are blocked by robots.txt, and the shell cannot reach youtube.com, so no video length could be confirmed (rule: never include an unconfirmed length). Claude in Chrome was not available. Revisit when Chrome is available: add up to 3 checked videos per lesson to tools/videos.py and re-render.
 
+Syllabus page numbers (6 Dec 2026): the PDF footer "Back to contents page ... NN" ends each page, so a subtopic is on the page of the first footer AFTER its heading. Lessons 24-28 had used the footer before (one page low); corrected and re-rendered. plan.py pages for Lessons 24-30 corrected; check plan.py pages for Topics 4-6 the same way before using them (4.1 is on page 28).
+
 ## Lessons
 | Lesson | Status | Videos | Notes |
 |---|---|---|---|

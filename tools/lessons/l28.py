@@ -7,7 +7,7 @@ FOLD = folder(N)
 def fig(f, k, cap, alt, width=640): return figure(FOLD, f, "Figure 28.%d" % k, cap, alt, width)
 
 obj = objectives([dict(
-    code="3.2.4", name="Dispersion of light", page="24",
+    code="3.2.4", name="Dispersion of light", page="25",
     core=[("Describe the dispersion of light as illustrated by the refraction of white light by a glass prism", ""),
           ("Know the traditional seven colours of the visible spectrum in order of frequency and in order of wavelength", "")],
     ext=[("Recall that visible light of a single frequency is described as monochromatic", "")],
@@ -103,7 +103,7 @@ prac = practice([
      "(a) Light of a single frequency. &nbsp;(b) A single green spot (the beam is refracted, changing direction) but no spectrum: the light has only one frequency, so it cannot be dispersed. &nbsp;(c) Red: 3.0 &times; 10<sup>8</sup> &divide; 1.514 = 1.98 &times; 10<sup>8</sup> m/s; violet: 3.0 &times; 10<sup>8</sup> &divide; 1.530 = 1.96 &times; 10<sup>8</sup> m/s; difference = 2.1 &times; 10<sup>6</sup> m/s (red faster).")])
 
 book = bookrefs([dict(section="Topic 3.2 <em>Light</em>, 3.2.4 Dispersion of light: the prism, the visible spectrum, monochromatic light", pages="136&ndash;159")])
-res = resources(book, "3.2.4", "24")
+res = resources(book, "3.2.4", "25")
 
 parts = [obj, intro, s1, s2, s3, vids, mis, apps, summ, prac, res, end_badge(N),
          coming_next("Lesson 29: Electromagnetic Spectrum",

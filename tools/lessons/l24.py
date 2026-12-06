@@ -7,7 +7,7 @@ FOLD = folder(N)
 def fig(f, k, cap, alt, width=640): return figure(FOLD, f, "Figure 24.%d" % k, cap, alt, width)
 
 obj = objectives([dict(
-    code="3.1", name="General properties of waves", page="22&ndash;23",
+    code="3.1", name="General properties of waves", page="23&ndash;24",
     core=[("Know that waves transfer energy without transferring matter", ""),
           ("Describe what is meant by wave motion as illustrated by vibrations in ropes and springs, and by experiments using water waves", ""),
           ("Describe the features of a wave in terms of wavefront, wavelength, frequency, crest (peak), trough, amplitude and wave speed", ""),
@@ -137,7 +137,7 @@ prac = practice([
      "(a) The waves spread out more beyond the gap; when the gap is about the same size as the wavelength the wavefronts become almost semicircular. The wavelength is unchanged. &nbsp;(b) Diffraction at an edge increases with wavelength, so the long-wavelength swell bends further around the end of the harbour wall into the region behind it, while short ripples hardly bend and are blocked.")])
 
 book = bookrefs([dict(section="Topic 3.1 <em>General properties of waves</em>: wave motion, transverse and longitudinal waves, wave terms, v = f&lambda;, reflection, refraction and diffraction in a ripple tank", pages="128&ndash;135")])
-res = resources(book, "3.1", "22&ndash;23")
+res = resources(book, "3.1", "23&ndash;24")
 
 parts = [obj, intro, s1, s2, s3, s4, vids, mis, apps, summ, prac, res, end_badge(N),
          coming_next("Lesson 25: Reflection of Light",

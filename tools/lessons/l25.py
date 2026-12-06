@@ -7,7 +7,7 @@ FOLD = folder(N)
 def fig(f, k, cap, alt, width=640): return figure(FOLD, f, "Figure 25.%d" % k, cap, alt, width)
 
 obj = objectives([dict(
-    code="3.2.1", name="Reflection of light", page="23",
+    code="3.2.1", name="Reflection of light", page="24",
     core=[("Define and use the terms normal, angle of incidence and angle of reflection", ""),
           ("Describe the formation of an optical image by a plane mirror and give its characteristics, i.e. same size, same distance from mirror, virtual", ""),
           ("State that for reflection, the angle of incidence is equal to the angle of reflection; recall and use this relationship", "")],
@@ -118,7 +118,7 @@ prac = practice([
      "(a) Light from her feet reflects into her eyes from a point halfway between her feet and her eyes: 1.50 &divide; 2 = 0.75 m above the floor. &nbsp;(b) The top edge must be halfway between her eyes and the top of her head: 1.50 + (1.60 &minus; 1.50)/2 = 1.55 m. Length = 1.55 &minus; 0.75 = 0.80 m (half her height).")])
 
 book = bookrefs([dict(section="Topic 3.2 <em>Light</em>, 3.2.1 Reflection of light: the law of reflection, plane mirror images, real and virtual images, periscopes", pages="136&ndash;159")])
-res = resources(book, "3.2.1", "23")
+res = resources(book, "3.2.1", "24")
 
 parts = [obj, intro, s1, s2, s3, vids, mis, apps, summ, prac, res, end_badge(N),
          coming_next("Lesson 26: Refraction of Light",
