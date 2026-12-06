@@ -23,7 +23,7 @@ Written 6 Dec 2026 (Nairobi). Between them the four lessons must cover every par
 - Extended: sight correction (eye structure, cornea, lens, retina, near and far points, short- and long-sightedness)
 - Key Terms lines on lenses
 
-## Lesson 28 Dispersion of Light (3.2.4)
+## Lesson 28 Dispersion of Light (3.2.4) - done
 - "Dispersion of light" (speeds of different frequencies in glass, prism, ROYGBIV, study-skills mnemonic, rainbow)
 - Extended: monochromatic light (laser through a block)
 - Key Terms lines on dispersion and monochromatic light

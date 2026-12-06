@@ -24,7 +24,7 @@ def darrow(f, x1, y1, x2, y2, c=NAVY, w=2.5, size=12):
 
 def polyline(f, pts, c=NAVY, w=3, dash=None, extra=""):
     f.add('<polyline points="%s" fill="none" stroke="%s" stroke-width="%s" stroke-linejoin="round"%s%s/>'
-          % (" ".join("%.1f,%.1f" % p for p in pts), c, w, (' stroke-dasharray="%s"' % dash) if dash else "", extra))
+          % (" ".join("%.1f,%.1f" % (float(p[0]), float(p[1])) for p in pts), c, w, (' stroke-dasharray="%s"' % dash) if dash else "", extra))
 
 def clip_rect(f, cid, x, y, w, h):
     f.add('<clipPath id="%s"><rect x="%.1f" y="%.1f" width="%.1f" height="%.1f"/></clipPath>' % (cid, x, y, w, h))
