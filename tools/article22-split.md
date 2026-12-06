@@ -9,7 +9,7 @@ Written 6 Dec 2026 (Nairobi). Between them the four lessons must cover every par
 - Extended: "Formation of an image in a plane mirror" (candle, rays from one point, dotted lines, same distance)
 - Key Terms lines on reflection; Extended line on constructing plane-mirror ray diagrams
 
-## Lesson 26 Refraction of Light (3.2.2)
+## Lesson 26 Refraction of Light (3.2.2) - done
 - "Refraction of light": towards/away from normal, along the normal, ray box and glass block
 - Extended: refractive index (speeds), Snell's law, worked example 1 (sin 50 / sin 20 = 2.24, diamond speed 1.34e8 m/s)
 - Total internal reflection, critical angle (semicircular block, 42 degrees), Extended n = 1/sin c and worked example 2 (n = 1.50)
