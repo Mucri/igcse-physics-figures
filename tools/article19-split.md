@@ -12,7 +12,7 @@ Written 6 Dec 2026 (Nairobi). Between them the four lessons must cover every par
 - "Explaining convection currents"
 - Key Terms lines on convection currents and the coloured-fluid / smoke demonstrations
 
-## Still to cover: Lesson 22 Radiation (2.3.3)
+## Lesson 22 Radiation (2.3.3) - done
 - "Radiation" (thermal camera, infrared image of a dog, emission and absorption change temperature)
 - Extended: room-temperature objects emit and absorb equally; "Radiation travels through empty space" (Sun to Earth) and the Activity on day/night absorption and emission
 - Extended: "The temperature of the Earth" (absorb vs emit balance, atmosphere, CO2, global warming)
@@ -20,7 +20,7 @@ Written 6 Dec 2026 (Nairobi). Between them the four lessons must cover every par
 - Extended: surface temperature, surface area (paperclip vs radiator, small animals huddling)
 - Key Terms lines on radiation; Extended summary lines on constant temperature, rate of emission, absorption/emission experiments with dark and light containers
 
-## Still to cover: Lesson 23 Consequences of Thermal Energy Transfer (2.3.4, last lesson of Topic 2: Key Terms for the whole topic)
+## Lesson 23 Consequences of Thermal Energy Transfer (2.3.4, last lesson of Topic 2: Key Terms for the whole topic) - done
 - "Controlling thermal energy transfer", "The vacuum flask" (Figure 4)
 - "Temperature control in buildings" (Figure 5 energy losses in a house; walls, carpets, double glazing, loft insulation, light paint, air flow in hot climates)
 - "Basic applications and consequences": kitchen pans, heating a room by convection
