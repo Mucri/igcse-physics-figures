@@ -43,3 +43,4 @@ Supplement
 3 Recall that visible light of a single frequency is described as monochromatic
 
 Page numbers corrected 6 Dec 2026: the "Back to contents page ... NN" footer comes at the END of each page, so a heading is on the page of the first footer AFTER it (as used for Topic 2). Checked with WebFetch: 3.1 starts on page 23 (footer between statements 5 and 6, so 23-24), 3.2.1 page 24, 3.2.2-3.2.4 page 25, 3.3 page 26, 3.4 page 27, 4.1 page 28.
+Topic 4 pages (footer before, after), checked 6 Dec 2026: 4.1 (27,28); 4.2.1-4.2.2 (28,29); 4.2.3-4.2.5 (29,30); 4.3.1-4.3.2 (30,31); 4.3.3, 4.4 (31,32); 4.5.1-4.5.3 (32,33); 4.5.4-4.5.6 (33,34); 5.1.1 (34,35). plan.py updated to the "after" pages for Lessons 31-46. No footer falls inside any of these subtopics.
